@@ -43,7 +43,7 @@ export default function InterviewSetup({
     <div className="min-h-screen bg-slate-950 text-white">
       <main className="min-h-screen p-6 md:p-10">
         <div className="mx-auto">
-          <header className="mb-8">
+          <header className="mb-8 md:mt-0 mt-12">
             <div className="flex items-center gap-2 text-blue-500">
               <Sparkles size={18} />
 

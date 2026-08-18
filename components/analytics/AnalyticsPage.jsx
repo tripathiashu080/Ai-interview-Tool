@@ -408,7 +408,7 @@ export default function AnalyticsPage() {
   }
 
   return (
-    <div className="w-full px-16 py-10">
+    <div className="w-full px-6 md:px-16 py-10">
       <AnalyticsHeader latestInterview={latestInterview} />
 
       <AnalyticsStats stats={stats} />

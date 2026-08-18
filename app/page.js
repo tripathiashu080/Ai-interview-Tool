@@ -49,7 +49,7 @@ export default function Home() {
         </FadeIn>
 
         <FadeIn y={20} delay={0.1} duration={0.6}>
-          <h1 className="relative max-w-4xl text-5xl font-bold leading-tight md:text-7xl">
+          <h1 className="relative max-w-4xl text-4xl font-bold leading-tight md:text-7xl">
             Prepare smarter.
             <br />
             <span className="inline-block text-blue-500 transition-transform duration-500 hover:scale-[1.02]">
@@ -69,7 +69,7 @@ export default function Home() {
           <div className="relative mt-10 flex gap-4">
             <Link
               href="/dashboard"
-              className="group flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 font-medium transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-xl hover:shadow-blue-600/20"
+              className="group flex items-center gap-2 rounded-xl bg-blue-600 px-3 md:px-6 py-3 font-medium transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-xl hover:shadow-blue-600/20"
             >
               Start Interview
               <ArrowRight

@@ -7,7 +7,7 @@ export default function DashboardHeader({ user }) {
   const router = useRouter();
 
   return (
-    <header className="mb-8 flex items-center justify-between">
+    <header className="mb-8 md:mt-0 mt-12 flex items-center gap-3 md:flex-row flex-col justify-between">
       <div>
         <div className="flex items-center gap-2 text-blue-500">
           <Brain size={18} />
@@ -43,7 +43,7 @@ export default function DashboardHeader({ user }) {
       <button
         type="button"
         onClick={() => router.push("/interview")}
-        className="flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-medium transition hover:bg-blue-500"
+        className="flex items-center gap-2 rounded-xl bg-blue-600 px-3 md:px-5 py-3 whitespace-nowrap text-sm font-medium transition hover:bg-blue-500"
       >
         <Play size={17} />
         Start Interview

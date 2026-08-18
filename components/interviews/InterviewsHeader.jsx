@@ -8,7 +8,7 @@ export default function InterviewsHeader({
   onStart,
 }) {
   return (
-    <header className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+    <header className="flex md:mt-0 mt-12 flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
 
       <div>
 

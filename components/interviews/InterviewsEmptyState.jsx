@@ -31,7 +31,7 @@ export default function InterviewsEmptyState({
       <button
         type="button"
         onClick={onStart}
-        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-medium transition hover:bg-blue-500"
+        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-3 md:px-5 py-3 text-sm font-medium transition hover:bg-blue-500"
       >
         <Play size={17} />
 
