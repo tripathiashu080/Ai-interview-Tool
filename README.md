@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🤖 InterviewAI — AI-Powered Interview Preparation Platform
 
-## Getting Started
+InterviewAI is an AI-powered interview preparation platform built with **Next.js** and **React**.
 
-First, run the development server:
+The application allows users to configure personalized interviews based on their department, job role, experience level, difficulty, and technical topics. Users can also upload and analyze their resumes, practice interviews using text or voice answers, receive AI-powered evaluations, and track their interview performance through dashboards and analytics.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📌 Table of Contents
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- [Overview](#-overview)
+- [Key Features](#-key-features)
+- [Application Flow](#-application-flow)
+- [User Features](#-user-features)
+- [Interview System](#-interview-system)
+- [Resume Analysis](#-resume-analysis)
+- [Dashboard & Analytics](#-dashboard--analytics)
+- [Authentication & User Data](#-authentication--user-data)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [Environment Variables](#-environment-variables)
+- [Running the Application](#-running-the-application)
+- [Build for Production](#-build-for-production)
+- [Data Storage](#-data-storage)
+- [Important Design Decisions](#-important-design-decisions)
+- [Interview Personalization](#-interview-personalization)
+- [Voice Interview](#-voice-interview)
+- [Performance Considerations](#-performance-considerations)
+- [Troubleshooting](#-troubleshooting)
+- [Future Improvements](#-future-improvements)
+- [Deployment](#-deployment)
+- [Contributing](#-contributing)
+- [License](#-license)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 🎯 Overview
 
-To learn more about Next.js, take a look at the following resources:
+InterviewAI is designed to simulate a real interview environment and help candidates practice before attending actual interviews.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Instead of providing the same questions to every user, the platform generates an interview based on the user's selected configuration.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+For example:
 
-## Deploy on Vercel
+```text
+Department:
+Engineering
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Role:
+Frontend Developer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Experience:
+3 Years
+
+Difficulty:
+Medium
+
+Topics:
+JavaScript
+React
+Next.js
+
+Questions:
+5
